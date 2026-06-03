@@ -24,9 +24,11 @@ implementation.
 
 Project documents:
 
+- [Open source impact](OPEN_SOURCE_IMPACT.md)
 - [Benchmarks and research notes](BENCHMARKS.md)
 - [Roadmap](ROADMAP.md)
 - [Contributing guide](CONTRIBUTING.md)
+- [Governance](GOVERNANCE.md)
 
 ---
 
