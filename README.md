@@ -12,6 +12,24 @@ Yamato Layout is a keyboard layout that fundamentally rethinks key placement for
 
 ---
 
+## Open Source Goal
+
+Yamato Layout is maintained as an open-source Japanese input research project.
+Its goal is to make romaji typing easier to learn, faster to practice, and more
+ergonomic on ordinary keyboards without custom hardware.
+
+The project welcomes benchmark results, Japanese IME compatibility reports,
+documentation improvements, and ports beyond the current Windows / AutoHotkey
+implementation.
+
+Project documents:
+
+- [Benchmarks and research notes](BENCHMARKS.md)
+- [Roadmap](ROADMAP.md)
+- [Contributing guide](CONTRIBUTING.md)
+
+---
+
 ## Why?
 
 QWERTY was designed in the 1870s to prevent typewriter jams. 150 years later, we're still using it — even though it's terrible for Japanese:
@@ -118,9 +136,7 @@ Similar design philosophy and comparable performance. Yamato's unique advantages
 
 ## License
 
-Copyright (c) 2025 本城 靖大 (honjoh0823). All Rights Reserved.
-
-Personal, non-commercial use only. Redistribution, modification, and commercial use are prohibited. See [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](LICENSE) for details.
 
 ## Author
 
